@@ -7,6 +7,9 @@ Rapports quotidiens automatisés de veille cybersécurité, axés en priorité s
 ## 📂 Archives des Derniers Briefs
 
 <!-- BRIEFS_INDEX -->
+- [2026-12-07 - Veille Cybersécurité France](briefs/2026-12-07.md)
+- [2026-12-06 - Veille Cybersécurité France](briefs/2026-12-06.md)
+- [2026-12-04 - Veille Cybersécurité France](briefs/2026-12-04.md)
 - [2026-12-02 - Veille Cybersécurité France](briefs/2026-12-02.md)
 - [2026-12-01 - Veille Cybersécurité France](briefs/2026-12-01.md)
 - [2026-11-30 - Veille Cybersécurité France](briefs/2026-11-30.md)
